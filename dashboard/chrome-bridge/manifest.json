@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "نبض‌بان | پل محلی Wokwi",
+  "version": "1.0.0",
+  "description": "ارسال خروجی آزمایشی سریال همین پروژه به پایتون روی همین رایانه",
+  "permissions": [],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": {"service_worker": "background.js"},
+  "content_scripts": [{
+    "matches": ["https://wokwi.com/projects/484381917539429377*"],
+    "js": ["content.js"],
+    "run_at": "document_idle"
+  }],
+  "action": {"default_title": "پل محلی نبض‌بان"}
+}
