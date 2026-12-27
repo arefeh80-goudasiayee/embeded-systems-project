@@ -76,10 +76,12 @@
 ## ساختار مخزن
 
 ```text
-hardware/wokwi/       کد و مدار ESP32 در Wokwi
-dashboard/            API، رابط کاربری و پایگاه دادهٔ محلی
-dashboard/chrome-bridge/ افزونهٔ Chrome
- docs/                مستندات معماری و راه‌اندازی
+embeded-systems-project/
+├── hardware/
+│   └── wokwi/                 کد و مدار ESP32 در Wokwi
+├── dashboard/                 API، رابط کاربری و پایگاه دادهٔ محلی
+│   └── chrome-bridge/          افزونهٔ Chrome
+└── docs/                       مستندات معماری و راه‌اندازی
 ```
 
 ## وضعیت پروژه
